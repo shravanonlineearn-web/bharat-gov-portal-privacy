@@ -5,11 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Bharat Gov Portal</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.65; max-width: 780px; margin: 0 auto; padding: 24px 16px; color: #1f2937; background: #f9fafb; }
-    main { background: #ffffff; padding: 24px; border-radius: 12px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
-    h1 { margin-top: 0; color: #0f3d7a; }
-    h2 { margin-top: 24px; font-size: 1.15rem; color: #111827; }
-    .meta { color: #4b5563; font-size: 0.95rem; }
+    body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.65; max-width: 780px; margin: 0 auto; padding: 24px 16px; color: #0b192c; background: #dce8f8; }
+    main { background: #f7faff; padding: 24px; border-radius: 14px; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08); }
+    h1 { margin-top: 0; color: #1e3a8a; }
+    h2 { margin-top: 24px; font-size: 1.15rem; color: #0b192c; }
+    .meta { color: #2e4361; font-size: 0.95rem; }
+    a { color: #1e3a8a; }
   </style>
 </head>
 <body>
@@ -23,17 +24,18 @@
     </p>
 
     <h2>1. Important Non-Government Disclaimer</h2>
-    <p>Bharat Gov Portal is an independent, private informational directory app. It is NOT affiliated with, endorsed by, authorized by, or operated by the Government of India or any State/UT government agency. All links redirect users to publicly available external government websites (.gov.in / .nic.in), governed by their own privacy policies and terms.</p>
+    <p>Bharat Gov Portal is an independent, private informational directory app. It is NOT affiliated with, endorsed by, authorized by, or operated by the Government of India or any State/UT government agency. All external links redirect users to publicly available government websites (.gov.in / .nic.in), governed by their own privacy policies and terms.</p>
 
     <h2>2. Information We Collect (Optional &amp; Minimal)</h2>
     <p>You can browse the public directory without creating an account or signing in.</p>
     <ul>
-      <li><strong>Optional Google Sign-In (Firebase Authentication):</strong> If you sign in with Google, we receive your basic profile (name, email, account ID) to sync your preferences and dashboard.</li>
-      <li><strong>User-Saved Data (Cloud Firestore):</strong> For signed-in users, we store only language/theme preferences, notification topic toggles, bookmarked portals, personal reminders, visit history, and submitted link reports.</li>
-      <li><strong>Local Preferences:</strong> Language, dark mode, and alert toggles are stored locally on your device.</li>
-      <li><strong>Push Notifications (Firebase Cloud Messaging):</strong> If you grant notification permission (Android 13+), Firebase manages a device push token and topic subscriptions (jobs, schemes, education, results, notices).</li>
-      <li><strong>AI Guide Queries (Firebase AI Logic):</strong> Queries voluntarily entered in the AI Guide are processed through Google's Firebase AI Logic service. Do not enter sensitive personal data in chat.</li>
-      <li><strong>App Security (Firebase App Check):</strong> Basic technical attestation signals protect backend APIs from abuse.</li>
+      <li><strong>Optional Google Sign-In (Firebase Authentication):</strong> If you choose to sign in with Google, we receive your basic account profile (name, email address, and account ID) solely to sync your preferences and personal dashboard.</li>
+      <li><strong>User-Saved Data (Cloud Firestore):</strong> For signed-in users, we store only language/theme preferences, notification topic toggles, bookmarked portals, personal reminders, visit history, and any incorrect-link reports you submit.</li>
+      <li><strong>Local Preferences:</strong> Language, dark mode, alert toggles, and optional rewarded ad-free pass expiry timestamps are stored locally on your device.</li>
+      <li><strong>Push Notifications (Firebase Cloud Messaging):</strong> If you grant notification permission (Android 13+), Firebase manages a device push token and your chosen topic subscriptions (jobs, schemes, education, results, notices).</li>
+      <li><strong>Advertising (Google AdMob):</strong> This app displays banner, interstitial, and optional rewarded ads via Google AdMob. AdMob may automatically collect and process the Android Advertising ID, IP address, app interaction signals, and basic device information to serve and measure ads under Google's policies.</li>
+      <li><strong>AI Guide Queries (Firebase AI Logic):</strong> Questions you voluntarily type into the in-app AI Guide are processed through Google's Firebase AI Logic service. Please do not enter sensitive personal information in chat.</li>
+      <li><strong>App Security (Firebase App Check):</strong> Basic technical attestation signals are used to protect backend APIs and prevent abuse.</li>
     </ul>
 
     <h2>3. Data We Strictly NEVER Collect</h2>
@@ -46,29 +48,40 @@
 
     <h2>4. App Permissions Used</h2>
     <ul>
-      <li><strong>INTERNET &amp; ACCESS_NETWORK_STATE:</strong> To load cloud directory updates, AI responses, and check connectivity.</li>
-      <li><strong>POST_NOTIFICATIONS (optional, Android 13+):</strong> To display push alerts for categories you enable.</li>
+      <li><strong>INTERNET &amp; ACCESS_NETWORK_STATE:</strong> To load cloud directory updates, AI responses, ads, and check connectivity.</li>
+      <li><strong>POST_NOTIFICATIONS (optional, Android 13+):</strong> To deliver push alerts for topics you enable.</li>
+      <li><strong>com.google.android.gms.permission.AD_ID:</strong> Used by Google AdMob for advertising measurement, frequency capping, and fraud prevention.</li>
     </ul>
 
     <h2>5. Third-Party Services Used</h2>
-    <p>This app uses Google Firebase services under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>: Firebase Authentication, Cloud Firestore, Firebase Cloud Messaging (FCM), Firebase AI Logic, and Firebase App Check. We do not sell or rent your personal data.</p>
+    <p>This app uses the following Google services, governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising Policies</a>:</p>
+    <ul>
+      <li>Google AdMob (Banner, Interstitial, and Rewarded Ads)</li>
+      <li>Firebase Authentication (Google Sign-In)</li>
+      <li>Cloud Firestore</li>
+      <li>Firebase Cloud Messaging (FCM)</li>
+      <li>Firebase AI Logic</li>
+      <li>Firebase App Check</li>
+    </ul>
+    <p>We do not sell or rent your personal data to any third party.</p>
 
     <h2>6. External Websites</h2>
-    <p>Links in the app open external government websites. We are not responsible for the content, availability, or privacy practices of external websites.</p>
+    <p>Tapping a portal link opens an external website in your browser. We are not responsible for the content, availability, or privacy practices of external websites.</p>
 
     <h2>7. Data Deletion &amp; User Rights (DPDP Act 2023 &amp; Google Play)</h2>
     <ul>
       <li><strong>In-App Deletion:</strong> Signed-in users can permanently delete all cloud data (profile preferences, bookmarks, reminders, visit history) via <em>Account &rarr; Delete My Cloud Data</em>.</li>
       <li><strong>Local Data:</strong> Clear anytime via Android Settings &rarr; Apps &rarr; Bharat Gov Portal &rarr; Storage &rarr; Clear Data.</li>
-      <li><strong>Notification Opt-Out:</strong> Turn off topic switches in the Account tab or disable notifications in Android Settings.</li>
-      <li><strong>Email Request:</strong> Contact <a href="mailto:shravanonlineearn@gmail.com">shravanonlineearn@gmail.com</a> for deletion or privacy inquiries.</li>
+      <li><strong>Advertising ID Reset / Opt-Out:</strong> Users can reset or delete their Advertising ID anytime via Android Settings &rarr; Privacy / Google &rarr; Ads.</li>
+      <li><strong>Notification Opt-Out:</strong> Turn off alert switches in the Account tab or disable notifications in Android Settings.</li>
+      <li><strong>Email Request:</strong> Contact <a href="mailto:shravanonlineearn@gmail.com">shravanonlineearn@gmail.com</a> for deletion requests or privacy questions.</li>
     </ul>
 
     <h2>8. Children's Privacy</h2>
-    <p>We do not knowingly collect personal information from children under 13 years of age.</p>
+    <p>Bharat Gov Portal does not knowingly collect personal information from children under 13 years of age.</p>
 
     <h2>9. Changes to This Policy</h2>
-    <p>We may update this Privacy Policy periodically. Changes will be posted on this page with an updated Effective Date.</p>
+    <p>We may update this Privacy Policy periodically as app features evolve. Updates will appear on this page with a revised Effective Date.</p>
 
     <h2>10. Contact Us</h2>
     <p>Email: <a href="mailto:shravanonlineearn@gmail.com">shravanonlineearn@gmail.com</a></p>
